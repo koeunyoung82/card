@@ -18,7 +18,7 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     font-family: 'Noto Sans KR', sans-serif;
-    background: #1a1410;
+    background: #0e1212;
     min-height: 100vh;
     display: flex;
     align-items: center;
@@ -28,7 +28,7 @@
   .card {
     width: 100%;
     max-width: 400px;
-    background: #f5f0e8;
+    background: #f2f8f6;
     border-radius: 20px;
     overflow: hidden;
     animation: rise 0.9s cubic-bezier(.22,1,.36,1) both;
@@ -36,11 +36,11 @@
   }
   @keyframes rise { from{opacity:0;transform:translateY(24px) scale(0.97)} to{opacity:1;transform:translateY(0) scale(1)} }
 
-  .card-top-line { height: 3px; background: linear-gradient(90deg, #8b4513, #c9a84c, #8b4513); }
+  .card-top-line { height: 3px; background: linear-gradient(90deg, #0f7663, #7fe0c6, #0f7663); }
 
   /* 헤더 — 좌텍스트 우사진 50:50 */
   .card-header {
-    background: #1a1410;
+    background: #0e1212;
     display: flex;
     align-items: center;
     height: 200px;
@@ -61,8 +61,8 @@
   .card-badge {
     font-size: 7px;
     letter-spacing: 0.13em;
-    color: #c9a84c;
-    border: 1px solid rgba(201,168,76,0.35);
+    color: #7fe0c6;
+    border: 1px solid rgba(127,224,198,0.35);
     padding: 3px 8px;
     display: inline-block;
     margin-bottom: 10px;
@@ -72,25 +72,25 @@
     font-family: 'Noto Serif KR', serif;
     font-size: 40px;
     font-weight: 700;
-    color: #f5f0e8;
+    color: #f2f8f6;
     line-height: 1;
     letter-spacing: -0.01em;
     margin-bottom: 5px;
   }
-  .card-name span { color: #c9a84c; }
+  .card-name span { color: #7fe0c6; }
   .card-name-en {
     font-family: 'Playfair Display', serif;
     font-style: italic;
     font-size: 10px;
-    color: #7a6e62;
+    color: #93a5a0;
     letter-spacing: 0.08em;
     margin-bottom: 12px;
   }
   .card-tagline {
     font-size: 10px;
-    color: #c4b5a5;
+    color: #b4c4bf;
     line-height: 1.85;
-    border-left: 2px solid #c9a84c;
+    border-left: 2px solid #7fe0c6;
     padding-left: 9px;
     text-align: left;
   }
@@ -106,7 +106,7 @@
     width: 155px;
     height: 155px;
     border-radius: 50%;
-    border: 2.5px solid #c9a84c;
+    border: 2.5px solid #7fe0c6;
     overflow: hidden;
     flex-shrink: 0;
     box-shadow: 0 4px 20px rgba(0,0,0,0.4);
@@ -119,11 +119,11 @@
     display: block;
   }
 
-  .gold-divider { height: 1px; background: linear-gradient(90deg, transparent, #c9a84c, transparent); }
+  .gold-divider { height: 1px; background: linear-gradient(90deg, transparent, #7fe0c6, transparent); }
 
   /* 역할 태그 */
   .roles-wrap {
-    background: #1a1410;
+    background: #0e1212;
     padding: 14px 20px 16px;
   }
   .roles-row {
@@ -136,23 +136,23 @@
   .role-tag {
     font-size: 9px;
     letter-spacing: 0.05em;
-    color: #c4b5a5;
-    background: rgba(201,168,76,0.08);
-    border: 1px solid rgba(201,168,76,0.2);
+    color: #b4c4bf;
+    background: rgba(127,224,198,0.08);
+    border: 1px solid rgba(127,224,198,0.2);
     padding: 4px 11px;
     border-radius: 20px;
     white-space: nowrap;
   }
 
   /* 현장 사진 */
-  .field { background: #1a1410; padding: 2px 0 18px; }
-  .field-head { display: flex; justify-content: space-between; padding: 0 20px 9px; font-size: 11px; color: #c9a84c; }
-  .field-head span:last-child { color: #a3968a; }
+  .field { background: #0e1212; padding: 2px 0 18px; }
+  .field-head { display: flex; justify-content: space-between; padding: 0 20px 9px; font-size: 11px; color: #7fe0c6; }
+  .field-head span:last-child { color: #93a5a0; }
   .field-row { display: flex; gap: 8px; overflow-x: auto; padding: 0 20px; scroll-snap-type: x proximity; scroll-padding-left: 20px; scrollbar-width: none; }
   .field-row::-webkit-scrollbar { display: none; }
   .field-row figure { flex: 0 0 112px; scroll-snap-align: start; }
   .field-row img { width: 112px; height: 140px; object-fit: cover; border-radius: 8px; display: block; }
-  .field-row figcaption { font-size: 11px; color: #c4b5a5; margin-top: 6px; line-height: 1.4; word-break: keep-all; }
+  .field-row figcaption { font-size: 11px; color: #b4c4bf; margin-top: 6px; line-height: 1.4; word-break: keep-all; }
 
   /* 본문 */
   .card-body { padding: 18px 18px 22px; }
@@ -164,23 +164,23 @@
     padding: 11px 13px;
     border-radius: 10px;
     text-decoration: none;
-    color: #1a1410;
+    color: #0e1212;
     background: #fff;
     transition: background 0.15s;
-    border: 1px solid #ede8dc;
+    border: 1px solid #dfebe7;
   }
-  .contact-item:hover { background: #ede8dc; }
+  .contact-item:hover { background: #dfebe7; }
   .contact-item:active { transform: scale(0.99); }
   .contact-icon {
     width: 32px; height: 32px;
     border-radius: 50%;
-    background: #8b4513;
+    background: #0f7663;
     display: flex; align-items: center; justify-content: center;
     flex-shrink: 0;
   }
-  .contact-icon svg { width: 14px; height: 14px; fill: #f5f0e8; }
-  .contact-value { font-size: 13.5px; font-weight: 500; color: #1a1410; flex: 1; }
-  .contact-arrow { font-size: 14px; color: #c4b5a5; }
+  .contact-icon svg { width: 14px; height: 14px; fill: #f2f8f6; }
+  .contact-value { font-size: 13.5px; font-weight: 500; color: #0e1212; flex: 1; }
+  .contact-arrow { font-size: 14px; color: #b4c4bf; }
 
   .diag-btn {
     display: flex;
@@ -188,9 +188,9 @@
     justify-content: space-between;
     gap: 12px;
     padding: 12px 15px;
-    background: #8b4513;
+    background: #0f7663;
     border-radius: 10px;
-    color: #f5f0e8;
+    color: #f2f8f6;
     margin-top: 7px;
     transition: background 0.18s;
     cursor: pointer;
@@ -199,9 +199,9 @@
     font-family: inherit;
     text-decoration: none;
   }
-  .diag-btn:hover { background: #7a3a10; }
+  .diag-btn:hover { background: #0b5c4d; }
   .diag-title { font-size: 12.5px; font-weight: 500; text-align: left; }
-  .diag-sub { font-size: 10px; color: rgba(245,240,232,0.6); margin-top: 1px; }
+  .diag-sub { font-size: 10px; color: rgba(242,248,246,0.6); margin-top: 1px; }
 
   .location-row {
     display: flex;
@@ -209,11 +209,11 @@
     gap: 8px;
     margin-top: 14px;
     padding-top: 12px;
-    border-top: 1px solid #e0d8cc;
+    border-top: 1px solid #d3e2dd;
   }
-  .location-dot { width: 5px; height: 5px; border-radius: 50%; background: #c9a84c; flex-shrink: 0; }
-  .location-text { font-size: 10px; color: #7a6e62; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .card-bottom-line { height: 3px; background: linear-gradient(90deg, #8b4513, #c9a84c, #8b4513); }
+  .location-dot { width: 5px; height: 5px; border-radius: 50%; background: #7fe0c6; flex-shrink: 0; }
+  .location-text { font-size: 10px; color: #5f6f6a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .card-bottom-line { height: 3px; background: linear-gradient(90deg, #0f7663, #7fe0c6, #0f7663); }
 </style>
 </head>
 <body>
@@ -285,10 +285,10 @@
         <div class="contact-arrow">›</div>
       </a>
       <a class="contact-item" href="https://koeunyoung82.github.io/card/portfolio.html">
-        <div class="contact-icon" style="background:#5a4a3a;">
-          <svg viewBox="0 0 24 24" fill="#f5f0e8"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
+        <div class="contact-icon" style="background:#2f3d3a;">
+          <svg viewBox="0 0 24 24" fill="#f2f8f6"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
         </div>
-        <div class="contact-value">포트폴리오 보기 <span style="font-size:11px;font-weight:400;color:#8b4513;">2026년 작업 추가</span></div>
+        <div class="contact-value">포트폴리오 보기 <span style="font-size:11px;font-weight:400;color:#0f7663;">2026년 작업 추가</span></div>
         <div class="contact-arrow">›</div>
       </a>
     </div>
@@ -301,7 +301,7 @@
           <div class="diag-sub">14문항 · AI 맞춤 피드백 · 무료</div>
         </div>
       </div>
-      <div style="font-size:16px;color:#c9a84c;">›</div>
+      <div style="font-size:16px;color:#7fe0c6;">›</div>
     </a>
 
     <div class="location-row">
