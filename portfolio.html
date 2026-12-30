@@ -81,6 +81,12 @@
   .c-title { font-family: 'Noto Serif KR', serif; font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: 3px; }
   .c-desc { font-size: 12px; color: var(--muted); line-height: 1.7; }
 
+  .career-cat[id], .career-row[id] { scroll-margin-top: 92px; }
+  .career-row:target { background: #ecf8f4; box-shadow: -8px 0 0 #ecf8f4, 8px 0 0 #ecf8f4; }
+  .career-cat:target { border-bottom: 2px solid var(--brown); }
+  a.hero-role { text-decoration: none; }
+  a.hero-role:hover, a.hero-role:active { background: var(--brown); color: #fff; }
+
   /* SKILLS */
   .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap: 12px; }
   .skill-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px; transition: border-color 0.2s, box-shadow 0.2s; }
@@ -150,15 +156,15 @@
       </p>
       <div class="hero-roles">
         <div class="hero-roles-row">
-          <span class="hero-role">취재 리포터</span>
-          <span class="hero-role">글(인터뷰)작가</span>
-          <span class="hero-role">구성작가</span>
+          <a class="hero-role" href="#reporter">취재 리포터</a>
+          <a class="hero-role" href="#writer">글(인터뷰)작가</a>
+          <a class="hero-role" href="#video">구성작가</a>
         </div>
         <div class="hero-roles-row">
-          <span class="hero-role">내레이터</span>
-          <span class="hero-role">영상 PM</span>
-          <span class="hero-role">행사 사회자</span>
-          <span class="hero-role">스피치 강사</span>
+          <a class="hero-role" href="#narration">내레이터</a>
+          <a class="hero-role" href="#video">영상 PM</a>
+          <a class="hero-role" href="#event">행사 사회자</a>
+          <a class="hero-role" href="#speech">스피치 강사</a>
         </div>
       </div>
     </div>
@@ -237,17 +243,17 @@
     </div>
 
     <div class="reveal">
-      <div class="career-cat">방송 · 리포팅 · 내레이션</div>
+      <div class="career-cat" id="reporter">방송 · 리포팅 · 내레이션</div>
       <div class="career-row"><div class="c-year">2016년~현재</div><div><div class="c-title">WTB·원주큐 원주시정방송 취재 리포터</div><div class="c-desc">매주 현장 취재, 원고 작성, 녹음 리포팅.</div></div></div>
-      <div class="career-row"><div class="c-year">2023년~현재</div><div><div class="c-title">시정책자 《행복원주》 글(인터뷰)작가</div><div class="c-desc">월 1회, 원주시 관련 인물 인터뷰 및 글 작성.</div></div></div>
-      <div class="career-row"><div class="c-year">2011년~현재</div><div><div class="c-title">울릉군정방송 기사작성 및 내레이션</div><div class="c-desc">월 1회 군정방송 구성·기사 작성·내레이션 담당.</div></div></div>
+      <div class="career-row" id="writer"><div class="c-year">2023년~현재</div><div><div class="c-title">시정책자 《행복원주》 글(인터뷰)작가</div><div class="c-desc">월 1회, 원주시 관련 인물 인터뷰 및 글 작성.</div></div></div>
+      <div class="career-row" id="narration"><div class="c-year">2011년~현재</div><div><div class="c-title">울릉군정방송 기사작성 및 내레이션</div><div class="c-desc">월 1회 군정방송 구성·기사 작성·내레이션 담당.</div></div></div>
       <div class="career-row"><div class="c-year">2015년~2018년</div><div><div class="c-title">원주 MBC 내레이터</div><div class="c-desc">《강원365》, 《다큐 감성》, 《다큐 나는 산다》 등.</div></div></div>
       <div class="career-row"><div class="c-year">2004년~2015년</div><div><div class="c-title">영서방송 방송 프로그램 내레이터</div><div class="c-desc">《VJ클럽》, 《중소기업 잡아라》 등.</div></div></div>
       <div class="career-row"><div class="c-year">2004년~현재</div><div><div class="c-title">지역 광고 구성 및 녹음 100여편</div><div class="c-desc">영서방송·원주MBC·라디오 광고 구성·녹음.</div></div></div>
       <div class="career-row"><div class="c-year">2004년</div><div><div class="c-title">MBC imNEWS 강원지역 뉴스 리포터</div><div class="c-desc">1인 VJ 제작 방식으로 강원지역 뉴스 리포팅.</div></div></div>
       <div class="career-row"><div class="c-year">2007년</div><div><div class="c-title">YBN 창사특집 《신들의 정원》 조연출</div><div class="c-desc">제안서 작성 및 현장 조연출.</div></div></div>
 
-      <div class="career-cat">홍보영상 · 영상PM</div>
+      <div class="career-cat" id="video">홍보영상 · 영상PM</div>
       <div class="career-row"><div class="c-year">2026년</div><div><div class="c-title">기상청 세계기상의날 기념영상 구성 및 영상PM</div><div class="c-desc">법정기념일 기념영상 기획·구성·영상PM.</div></div></div>
       <div class="career-row"><div class="c-year">2026년</div><div><div class="c-title">산업재해노동자의날 기념영상·홍보숏폼 영상PM</div><div class="c-desc">법정기념일 기념영상 및 SNS 숏폼 구성·영상PM.</div></div></div>
       <div class="career-row"><div class="c-year">2026년</div><div><div class="c-title">원주시 시장 이·취임 영상 구성</div><div class="c-desc">민선 8기 기록영상 〈지난 4년의 여정〉(7분), 민선 9기 취임영상(3분).</div></div></div>
@@ -264,7 +270,7 @@
       <div class="career-row"><div class="c-year">2008년~2012년</div><div><div class="c-title">원주시 관련 홍보영상 20여편 구성</div><div class="c-desc">원주시의회, 상하수도사업본부, 안전도시 등.</div></div></div>
       <div class="career-row"><div class="c-year">2014년</div><div><div class="c-title">영월군 슬로시티 홍보영상 외 10여편</div><div class="c-desc">영월군 관련 각종 홍보물 기획·구성.</div></div></div>
 
-      <div class="career-cat">행사 사회</div>
+      <div class="career-cat" id="event">행사 사회</div>
       <div class="career-row"><div class="c-year">2026년<br>31건</div><div><div class="c-title">기념식 · 공식 행사</div><div class="c-desc">횡성 4.1만세운동, 네덜란드 참전 기념 참배, 보은군 안전한국훈련, 횡성군 현충일 추념식, 원주시 민선 8기 퇴임식, 횡성군 퇴임식, 원주시 광복절 기념식, 강원도 양성평등대회, 천사데이 기념식.</div></div></div>
       <div class="career-row"><div class="c-year">2026년</div><div><div class="c-title">축제 · 공연</div><div class="c-desc">국가유산야행(강원감영), 섬강페스타, 원주시 부부축제, 소문의 횡성, 아이리스앙상블 어린이 음악회, 호국콘서트, 원주그림책페스티벌 개막식, 밴드배틀, 횡성합창제, 횡성 클래식 오픈에어, 횡성유스콰이어, 뮤지컬 〈민긍호〉, 보광사 음악회, 횡성군민오케스트라, 제4회 횡성교향악 대축제, 횡성 제야의 타종 행사(12월 31일).</div></div></div>
       <div class="career-row"><div class="c-year">2026년</div><div><div class="c-title">시민 · 복지 행사</div><div class="c-desc">원주시 어버이날, 횡성군 축산인의 날, 원주시 시민반상회 〈뜻모아〉, 사회복지대축제, 사회적경제컴퍼니, 횡성 지역사회보장협의체 성과공유회.</div></div></div>
@@ -272,7 +278,7 @@
       <div class="career-row"><div class="c-year">2025년</div><div><div class="c-title">횡성아트센터 개관식 · 섬강뮤직페스타 · 2025혁신페스타 외</div><div class="c-desc">횡성 4.1만세운동, 장애인의날, 토크콘서트, 원주 안전한국훈련, 지구별음악여행 10회, 제천문화재단 음악탐험대, 횡성이모빌리티축제 등.</div></div></div>
       <div class="career-row"><div class="c-year">다년간</div><div><div class="c-title">MBC 최삼규 다큐감독 캠프 행사 4년 연속 진행</div><div class="c-desc">횡성군민체육대회, 횡성군민오케스트라 창단연주회 사회.</div></div></div>
 
-      <div class="career-cat">교육 · 강의</div>
+      <div class="career-cat" id="speech">교육 · 강의</div>
       <div class="career-row"><div class="c-year">2026년</div><div><div class="c-title">원주영상미디어센터 〈미디어 스피치〉</div><div class="c-desc">성인 대상 3회 과정. 목소리 찾기, 원고 쓰고 읽기, 현장 연습과 녹음.</div></div></div>
       <div class="career-row"><div class="c-year">2026년</div><div><div class="c-title">횡성 청소년 도슨트 〈내가 그린 횡성, 네가 전하는 이야기〉</div><div class="c-desc">스피치 교육과정 개발·강의, 디지털 워크북 제작, 전시 연계 운영.</div></div></div>
       <div class="career-row"><div class="c-year">2017년~현재</div><div><div class="c-title">스피치 강사</div><div class="c-desc">도슨트·군부대·학교 출강. 키즈부터 성인 대상 맞춤 스피치 코칭.</div></div></div>
