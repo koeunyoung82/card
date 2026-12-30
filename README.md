@@ -329,7 +329,7 @@
     <!-- 지역 -->
     <div class="location-row">
       <div class="location-dot"></div>
-      <div class="location-text">강원특별자치도 원주 · 횡성 기반 구조형 커뮤니케이터 · 2026</div>
+      <div class="location-text">강원특별자치도 원주 · 횡성 기반 듣는 사람을 생각하는 커뮤니케이터 · 2026</div>
     </div>
   </div>
 
